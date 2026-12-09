@@ -1,20 +1,20 @@
 {
-  "name": "gb_io",
-  "package": "gb-io",
-  "version": "1.0.0",
-  "title": "مكتبة gb_io — مكتبة gb_io للغة APL للغة APL",
-  "description": "مكتبة gb_io للغة APL. كلمات عربية للغة APL تلف حزمة gb_io.",
-  "entry": "gb_io_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gb-io"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gb_io"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gb_io"
+ "name": "gb_io",
+ "package": "gb-io",
+ "version": "1.0.0",
+ "title": "مكتبة gb_io للغة APL",
+ "description": "مكتبة gb_io للغة APL. كلمات عربية للغة APL تلف حزمة gb_io.",
+ "entry": "gb_io_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gb-io"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gb_io"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gb_io"
 }
